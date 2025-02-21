@@ -1,0 +1,11 @@
+{
+  "extends": "@extension/tsconfig/module",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "outDir": "dist",
+    "paths": {
+      "@extension/env": ["../env"]
+    }
+  },
+  "include": ["lib", "index.mts", "injections-build.ts"]
+}
